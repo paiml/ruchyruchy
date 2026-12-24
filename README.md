@@ -6,10 +6,9 @@
 [![Ruchy Version](https://img.shields.io/badge/Ruchy-v3.153.0+-blue.svg)](https://github.com/paiml/ruchy)
 [![Debugger](https://img.shields.io/badge/Debugger-100%25%20Complete-success.svg)](./INTEGRATION.md)
 [![Tests](https://img.shields.io/badge/Tests-730+-orange.svg)](./INTEGRATION.md)
-[![Book](https://img.shields.io/badge/Book-Online-blue.svg)](https://paiml.github.io/ruchyruchy/)
 [![Toyota Way](https://img.shields.io/badge/Toyota%20Way-EXTREME%20TDD-green.svg)](https://lean.org/toyota-production-system/)
 
-**Bootstrap infrastructure and educational resource supporting the [Ruchy programming language](https://github.com/paiml/ruchy) ecosystem.** While the main Ruchy project has achieved [actual self-hosting](https://github.com/paiml/ruchy/blob/main/SELF_HOSTING_ACHIEVEMENT.md), RuchyRuchy provides educational examples, development tools, and performance validation for learning compiler construction concepts.
+**Bootstrap infrastructure and educational resource supporting the [Ruchy programming language](https://github.com/paiml/ruchy) ecosystem.** While the main Ruchy project has achieved actual self-hosting, RuchyRuchy provides educational examples, development tools, and performance validation for learning compiler construction concepts.
 
 > **🏆 IMPORTANT**: The main [Ruchy project](https://github.com/paiml/ruchy) achieved **real self-hosting** in August 2025. This project serves as **bootstrap infrastructure and education** to support that ecosystem.
 
@@ -65,7 +64,7 @@ ruchydbg validate
 cargo install ruchy
 
 # Clone the educational bootstrap project
-git clone https://github.com/pragmatic-ai-labs/ruchyruchy.git
+git clone https://github.com/paiml/ruchyruchy.git
 cd ruchyruchy
 
 # Build and install
@@ -435,7 +434,7 @@ make quality-check   # Toyota Way validation
 - **Value**: Learning resource and development support
 
 ### 📝 Official Recognition
-From [Ruchy v1.9.1 Release Notes](https://github.com/paiml/ruchy/blob/main/RELEASE_NOTES_v1.9.1.md):
+From Ruchy v1.9.1 Release Notes:
 > **ruchyruchy**: Bootstrap infrastructure complete, ready for Stage 0
 
 ## 🎓 Interactive Learning Resources
@@ -574,7 +573,6 @@ We welcome contributions! See our comprehensive [CONTRIBUTING.md](./CONTRIBUTING
 ## 🔗 Links
 
 - **Main Ruchy Project**: https://github.com/paiml/ruchy (the actual self-hosting compiler)
-- **Ruchy Self-Hosting Achievement**: [SELF_HOSTING_ACHIEVEMENT.md](https://github.com/paiml/ruchy/blob/main/SELF_HOSTING_ACHIEVEMENT.md)
 - **Project Relationship**: [PROJECT_RELATIONSHIP_CLARIFICATION.md](./PROJECT_RELATIONSHIP_CLARIFICATION.md)
 - **Performance Validation**: [BOOTSTRAP_COMPLETE.md](./BOOTSTRAP_COMPLETE.md)
 
